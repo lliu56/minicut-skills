@@ -12,7 +12,7 @@
   "homepage": "https://www.minicut.ai",
   "keywords": ["mcp", "mcp-server", "minicut", "ai video", "short drama", "ai film"],
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "zod": "^3.25.0"
   }
 }
